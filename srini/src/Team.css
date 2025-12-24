@@ -1,0 +1,72 @@
+.team-section {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.team-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.team-description {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.team-card {
+  background-color: #f0e9ff;
+  border-radius: 10px;
+  padding: 30px 20px;
+  width: 250px;
+  transition: 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.team-name {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.team-designation {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.icon-img {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background-color: #fff;
+  padding: 6px;
+  transition: all 0.3s ease;
+}
+
+.icon-img:hover {
+  background-color: #6a5acd;
+  transform: scale(1.1);
+}

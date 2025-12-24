@@ -1,0 +1,68 @@
+.signin {
+  background: #f9fafc;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.signin h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.signin form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.signin input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.signin input:focus {
+  border-color: #28a745;
+  outline: none;
+}
+
+.signin button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.signin button:hover {
+  background-color: #1e7e34;
+}
+
+.signin p {
+  text-align: center;
+  color: #444;
+  font-weight: 500;
+}
+
+.student-details {
+  background: #eaf4ff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.student-details h3 {
+  color: #007bff;
+}
+
+.student-details p {
+  margin: 5px 0;
+  font-size: 15px;
+}
